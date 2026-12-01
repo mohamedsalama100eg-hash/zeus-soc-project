@@ -1,0 +1,2 @@
+alert http any any -> any any (msg:"LAB ZEUS-like C2 POST to gate.php"; flow:established,to_server; http.method; content:"POST"; http.uri; content:"/gate.php"; nocase; classtype:trojan-activity; sid:1000001; rev:1;)
+alert http any any -> any any (msg:"LAB ZEUS-like config download config.bin"; flow:established,to_server; http.uri; content:"/config.bin"; nocase; classtype:trojan-activity; sid:1000002; rev:1;)
