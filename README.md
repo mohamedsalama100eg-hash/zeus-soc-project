@@ -36,3 +36,5 @@ Volatility and YARA, in an isolated virtual lab.
 - yara/      YARA rules
 - splunk/    Splunk searches
 - docs/      report and screenshots
+  ## Video Walkthrough
+https://youtu.be/NPeB815Bdiw
