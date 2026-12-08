@@ -1,4 +1,4 @@
-# Zeus Banking Trojan - SOC Diploma Project
+# Zeus Banking Trojan 
 
 Detection and analysis of the Zeus banking trojan using Suricata, Splunk,
 Volatility and YARA, in an isolated virtual lab.
@@ -36,3 +36,5 @@ Volatility and YARA, in an isolated virtual lab.
 - yara/      YARA rules
 - splunk/    Splunk searches
 - docs/      report and screenshots
+## Author 
+Mohamed Emad Salama
